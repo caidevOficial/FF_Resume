@@ -1,0 +1,414 @@
+{
+  "meta": {
+    "author": "Facundo Falcone",
+    "email": "a.facundo.falcone@gmail.com",
+    "linkedin_url": "https://www.linkedin.com/in/facundo-falcone/",
+    "linkedin_display": "linkedin.com/in/facundo-falcone",
+    "github_url": "https://github.com/caidevOficial",
+    "github_display": "github.com/caidevOficial"
+  },
+  "es": {
+    "output_basename": "Facundo_Falcone_Data_Engineer_ES",
+    "html_lang": "es-AR",
+    "header": {
+      "name": "Facundo Falcone",
+      "title": "Data Engineer",
+      "subtitle": "Google Cloud Platform (GCP) · BigQuery · Python · SQL · Terraform · Azure DevOps CI/CD",
+      "location": "Buenos Aires, Argentina (100% Remoto)",
+      "email": "a.facundo.falcone@gmail.com",
+      "linkedin_url": "https://www.linkedin.com/in/facundo-falcone/",
+      "linkedin_display": "linkedin.com/in/facundo-falcone",
+      "github_url": "https://github.com/caidevOficial",
+      "github_display": "github.com/caidevOficial"
+    },
+    "headings": {
+      "summary": "Resumen Profesional",
+      "skills": "Habilidades Técnicas",
+      "experience": "Experiencia Profesional",
+      "education": "Educación",
+      "certifications": "Certificaciones",
+      "languages": "Idiomas"
+    },
+    "summary": "Data Engineer y Python Developer con casi 6 años de experiencia en Accenture diseñando, migrando y automatizando soluciones analíticas escalables sobre Google Cloud Platform (GCP) y BigQuery, complementado con 5 años y 8 meses de trayectoria docente enseñando Python y programación en la Universidad Tecnológica Nacional (UTN). Especializado en pipelines ETL/ELT, modelado de datos en Cloud Data Lakes, infraestructura como código con Terraform y automatización CI/CD con Azure DevOps y YAML. Actualmente cursando la Licenciatura en Ciencias de Datos (UNICABA) y disponible para roles 100% remotos en Ingeniería de Datos y Arquitectura Cloud.",
+    "skills": [
+      {
+        "category": "Cloud y Plataformas de Datos",
+        "items": "Google Cloud Platform (GCP), Google BigQuery (DDL/DML), Cloud Data Lakes, Pipelines ETL/ELT, Modelado de Datos, Migración Apache Hive"
+      },
+      {
+        "category": "Programación y Bases de Datos",
+        "items": "Python, Pandas, NumPy, SQL, T-SQL, MySQL, SQLite, Django, REST APIs"
+      },
+      {
+        "category": "DevOps, IaC e Ingeniería",
+        "items": "Terraform (IaC), Azure DevOps, Pipelines CI/CD, Orquestación YAML, Git, GitHub, Linux/Bash, Agile/Scrum, Agentic AI & LLMs"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Accenture Argentina",
+        "tenure": "Ene 2021 – Actualidad (~6 años) | Remoto",
+        "roles": [
+          {
+            "title": "Data Engineer Analyst",
+            "period": "Sept 2023 – Actualidad",
+            "team": "CIO — SEA [Self-Enable Analytics] & Finance Program Team",
+            "bullets": [
+              "Lidero iniciativas de ingeniería de datos para los programas Finance y Self-Enable Analytics (SEA) sobre el Data Lake empresarial AIA en Google Cloud Platform (GCP), asegurando disponibilidad y calidad analítica para el negocio.",
+              "Diseño, optimizo y mantengo esquemas complejos en Google BigQuery (DDL/DML), modelos de datos y tablas analíticas curadas que habilitan tableros ejecutivos de BI y visualización.",
+              "Desarrollo automatizaciones en Python y pipelines ETL/ELT end-to-end para agilizar la ingesta, validación y transformación de conjuntos de datos en entornos ágiles.",
+              "Construyo y mantengo pipelines CI/CD automatizados en Azure DevOps, orquestando despliegues repetibles de infraestructura y activos de datos mediante YAML y Terraform."
+            ]
+          },
+          {
+            "title": "Data Engineer",
+            "period": "Abr 2022 – Sept 2023",
+            "team": "CIO — SEA [Self-Enable Analytics] Team",
+            "bullets": [
+              "Diseñé y escalé activos de datos en la nube dentro del programa CIO Self-Enable Analytics (SEA) sobre Google Cloud Platform (GCP) para soportar cargas analíticas corporativas.",
+              "Implementé pipelines ETL/ELT automatizados con Python y SQL en BigQuery para ingerir, limpiar y curar grandes volúmenes de datos destinados a consumo analítico.",
+              "Administré infraestructura en GCP, versionado DDL/DML y flujos de despliegue continuo utilizando Terraform, orquestación YAML y Azure DevOps CI/CD."
+            ]
+          },
+          {
+            "title": "Junior Data Engineer",
+            "period": "Jul 2021 – Abr 2022",
+            "team": "CIO — AIA Migration Team",
+            "bullets": [
+              "Ejecuté la migración end-to-end de activos de datos legacy desde Apache Hive hacia Google Cloud Platform (BigQuery), completando íntegramente el ciclo del proyecto.",
+              "Desarrollé scripts de automatización en Python y flujos orquestados en YAML para validar tablas migradas y garantizar la integridad y consistencia de los datos entre entornos.",
+              "Configuré pipelines CI/CD en Azure DevOps y gestioné recursos de datos en GCP."
+            ]
+          },
+          {
+            "title": "Analytics Associate",
+            "period": "Ene 2021 – Jul 2021",
+            "team": "CIO — Self-Service Analytics Team",
+            "bullets": [
+              "Acompañé al equipo CIO Self-Service en análisis de datos, curación de tablas y tareas iniciales de migración desde Apache Hive hacia BigQuery en GCP.",
+              "Creé y mantuve scripts DDL/DML en BigQuery junto con utilidades en Python y Pandas para automatizar procesamientos rutinarios de datos."
+            ]
+          }
+        ]
+      },
+      {
+        "company": "Universidad Tecnológica Nacional (UTN)",
+        "tenure": "Ene 2021 – Ago 2026 (5 años 8 meses) | Remoto",
+        "roles": [
+          {
+            "title": "Docente Universitario — Programación en Python y Sistemas de Procesamiento de Datos",
+            "period": "Ene 2021 – Ago 2026",
+            "team": "Progresión: Profesor Titular [Python] (Ago 2024 – Ago 2026, Programación I) | Profesor Ayudante [Python] (Ago 2022 – Jul 2024, Programación I y Laboratorio I) | Profesor Ayudante [SPD] (Ene 2021 – Jul 2022, Sistemas de Procesamiento de Datos)",
+            "bullets": [
+              "Dicté clases teóricas y sesiones prácticas de live coding en Python sobre estructuras de datos, algoritmos, buenas prácticas de diseño de software, depuración y código limpio.",
+              "Diseñé material académico, guías de ejercicios prácticos y proyectos integradores alineados a estándares de la industria.",
+              "Mentoreé estudiantes universitarios y coordiné evaluaciones técnicas junto al equipo de ayudantes de cátedra."
+            ]
+          }
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "Licenciatura en Ciencias de Datos",
+        "institution": "Universidad de la Ciudad de Buenos Aires (UNICABA)",
+        "period": "Jul 2026 – Dic 2028 (En curso)",
+        "focus": "Enfoque: Ciencia de Datos, Machine Learning, Modelado Estadístico, Analítica de Big Data y Tecnologías de la Información."
+      },
+      {
+        "degree": "Técnico Universitario en Programación",
+        "institution": "Universidad Tecnológica Nacional (UTN)",
+        "period": "Ene 2020 – Jul 2024 (Graduado)",
+        "focus": "Enfoque: Ingeniería de Software, Programación Orientada a Objetos (POO), Bases de Datos Relacionales (SQL) y Estructuras de Datos."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Claude Academy: AI Capabilities and Limitations",
+        "issuer": "Anthropic",
+        "date": "Ago 2026",
+        "credential_id": "ID: 077c247b2bab490c443ecd9e8ded36ad",
+        "links": [
+          {
+            "label": "Verificar credencial",
+            "url": "https://academy.claude.com/verify/077c247b2bab490c443ecd9e8ded36ad"
+          }
+        ]
+      },
+      {
+        "name": "Reinvention with Agentic AI",
+        "issuer": "Accenture",
+        "date": "Dic 2025",
+        "credential_id": "ID: 99099089-bccc-4bbb-a58a-4e7ce9943ea9",
+        "links": [
+          {
+            "label": "Insignia Credly",
+            "url": "https://www.credly.com/badges/99099089-bccc-4bbb-a58a-4e7ce9943ea9/linked_in_profile"
+          }
+        ]
+      },
+      {
+        "name": "Patrones de Diseño POO en Python",
+        "issuer": "Udemy",
+        "date": "Ago 2023",
+        "credential_id": null,
+        "links": [
+          {
+            "label": "Certificado",
+            "url": "https://www.udemy.com/certificate/UC-8659df6a-0562-47d0-a5f1-36336e8206fe/"
+          }
+        ]
+      },
+      {
+        "name": "Manipulación y Transformación de Datos con Python, Pandas y NumPy",
+        "issuer": "Platzi",
+        "date": "Sep–Oct 2022",
+        "credential_id": null,
+        "links": [
+          {
+            "label": "Python [22 hs]",
+            "url": "https://platzi.com/p/facufalcone/curso/4095-road-to-data-diploma/diploma/detalle/"
+          },
+          {
+            "label": "Pandas y NumPy [11 hs]",
+            "url": "https://platzi.com/p/facufalcone/curso/2912-pandas-numpy/diploma/detalle/"
+          }
+        ]
+      },
+      {
+        "name": "Curso Profesional de Base de Datos",
+        "issuer": "Código Facilito",
+        "date": "Jun 2022",
+        "credential_id": null,
+        "links": [
+          {
+            "label": "Certificado PDF",
+            "url": "https://codigofacilito.com/certificates/41887.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Entrenamiento en Google Cloud Platform (GCP) [20 hs]",
+        "issuer": "Platzi",
+        "date": "Ene 2022",
+        "credential_id": null,
+        "links": [
+          {
+            "label": "Certificado",
+            "url": "https://platzi.com/p/facufalcone/curso/1911-course/diploma/detalle/"
+          }
+        ]
+      },
+      {
+        "name": "Análisis de Datos con Python",
+        "issuer": "IEEE-ITBA",
+        "date": "Oct 2021",
+        "credential_id": null,
+        "links": []
+      }
+    ],
+    "languages": "Español (Nativo) · Inglés (B2) · Chino Mandarín (Básico - HSK 1)"
+  },
+  "en": {
+    "output_basename": "Facundo_Falcone_Data_Engineer_EN",
+    "html_lang": "en-US",
+    "header": {
+      "name": "Facundo Falcone",
+      "title": "Data Engineer",
+      "subtitle": "Google Cloud Platform (GCP) · BigQuery · Python · SQL · Terraform · Azure DevOps CI/CD",
+      "location": "Buenos Aires, Argentina (100% Remote)",
+      "email": "a.facundo.falcone@gmail.com",
+      "linkedin_url": "https://www.linkedin.com/in/facundo-falcone/",
+      "linkedin_display": "linkedin.com/in/facundo-falcone",
+      "github_url": "https://github.com/caidevOficial",
+      "github_display": "github.com/caidevOficial"
+    },
+    "headings": {
+      "summary": "Professional Summary",
+      "skills": "Technical Skills",
+      "experience": "Professional Experience",
+      "education": "Education",
+      "certifications": "Certifications",
+      "languages": "Languages"
+    },
+    "summary": "Data Engineer and Python Developer with nearly 6 years of experience at Accenture designing, migrating, and automating scalable cloud analytics solutions on Google Cloud Platform (GCP) and BigQuery, complemented by 5 years and 8 months teaching Python and programming at the National Technological University (UTN). Specialized in ETL/ELT pipelines, Cloud Data Lake data modeling, Infrastructure as Code with Terraform, and CI/CD automation using Azure DevOps and YAML. Currently pursuing a B.Sc. in Data Science (UNICABA) and open to 100% remote Data Engineering and Cloud Architecture opportunities.",
+    "skills": [
+      {
+        "category": "Cloud & Data Platforms",
+        "items": "Google Cloud Platform (GCP), Google BigQuery (DDL/DML), Cloud Data Lakes, ETL/ELT Pipelines, Data Modeling, Apache Hive Migration"
+      },
+      {
+        "category": "Programming & Databases",
+        "items": "Python, Pandas, NumPy, SQL, T-SQL, MySQL, SQLite, Django, REST APIs"
+      },
+      {
+        "category": "DevOps, IaC & Engineering",
+        "items": "Terraform (IaC), Azure DevOps, CI/CD Pipelines, YAML Orchestration, Git, GitHub, Linux/Bash, Agile/Scrum, Agentic AI & LLMs"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Accenture Argentina",
+        "tenure": "Jan 2021 – Present (~6 yrs) | Remote",
+        "roles": [
+          {
+            "title": "Data Engineer Analyst",
+            "period": "Sep 2023 – Present",
+            "team": "CIO — SEA [Self-Enable Analytics] & Finance Program Team",
+            "bullets": [
+              "Lead data engineering initiatives for the Finance and Self-Enable Analytics (SEA) programs on Accenture's enterprise AIA Data Lake in Google Cloud Platform (GCP), ensuring reliable analytical delivery.",
+              "Design, optimize, and maintain complex BigQuery schemas (DDL/DML), data models, and curated analytical tables that power executive BI and reporting dashboards.",
+              "Build Python automations and end-to-end ETL/ELT pipelines to streamline data ingestion, validation, and transformation workflows in an agile delivery environment.",
+              "Develop and maintain automated CI/CD pipelines in Azure DevOps, orchestrating repeatable infrastructure and data deployments via YAML and Terraform."
+            ]
+          },
+          {
+            "title": "Data Engineer",
+            "period": "Apr 2022 – Sep 2023",
+            "team": "CIO — SEA [Self-Enable Analytics] Team",
+            "bullets": [
+              "Engineered and scaled cloud data assets within the CIO Self-Enable Analytics (SEA) program on Google Cloud Platform (GCP) to support enterprise analytics workloads.",
+              "Implemented automated ETL/ELT pipelines using Python and SQL (BigQuery) to ingest, cleanse, and curate large-scale datasets for downstream consumption.",
+              "Managed GCP infrastructure, DDL/DML versioning, and continuous deployment workflows using Terraform, YAML orchestration, and Azure DevOps CI/CD."
+            ]
+          },
+          {
+            "title": "Junior Data Engineer",
+            "period": "Jul 2021 – Apr 2022",
+            "team": "CIO — AIA Migration Team",
+            "bullets": [
+              "Executed the end-to-end migration of legacy data assets from Apache Hive to Google Cloud Platform (BigQuery), successfully completing the full project lifecycle.",
+              "Developed Python automation scripts and YAML-orchestrated validation workflows to verify migrated tables and ensure cross-environment data integrity and consistency.",
+              "Configured Azure DevOps CI/CD pipelines and managed GCP data environment resources."
+            ]
+          },
+          {
+            "title": "Analytics Associate",
+            "period": "Jan 2021 – Jul 2021",
+            "team": "CIO — Self-Service Analytics Team",
+            "bullets": [
+              "Supported the CIO Self-Service team with data analysis, table curation, and initial Apache Hive-to-BigQuery migration tasks on Google Cloud Platform.",
+              "Created and maintained BigQuery DDL/DML scripts alongside Python and Pandas utilities to automate routine data processing tasks."
+            ]
+          }
+        ]
+      },
+      {
+        "company": "Universidad Tecnológica Nacional (UTN)",
+        "tenure": "Jan 2021 – Aug 2026 (5 yrs 8 mos) | Remote",
+        "roles": [
+          {
+            "title": "University Professor — Python Programming & Data Processing Systems",
+            "period": "Jan 2021 – Aug 2026",
+            "team": "Progression: Main Professor [Python] (Aug 2024 – Aug 2026, Programming I) | Assistant Professor [Python] (Aug 2022 – Jul 2024, Programming I & Laboratory I) | Assistant Professor [SPD] (Jan 2021 – Jul 2022, Data Processing Systems)",
+            "bullets": [
+              "Led university lectures and live coding lab sessions in Python covering data structures, algorithms, software design best practices, debugging, and clean code.",
+              "Designed industry-aligned curriculum materials, practical coding exercises, and integrative evaluation projects.",
+              "Mentored students and coordinated academic assessments alongside teaching assistants."
+            ]
+          }
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Sc. in Data Science (Licenciatura en Ciencias de Datos)",
+        "institution": "Universidad de la Ciudad de Buenos Aires (UNICABA)",
+        "period": "Jul 2026 – Dec 2028 (In Progress)",
+        "focus": "Focus: Data Science, Machine Learning, Statistical Modeling, Big Data Analytics, and Information Technology."
+      },
+      {
+        "degree": "University Degree in Computer Programming",
+        "institution": "Universidad Tecnológica Nacional (UTN)",
+        "period": "Jan 2020 – Jul 2024 (Graduated)",
+        "focus": "Focus: Software Engineering, Object-Oriented Programming (OOP), Relational Databases (SQL), and Data Structures."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Claude Academy: AI Capabilities and Limitations",
+        "issuer": "Anthropic",
+        "date": "Aug 2026",
+        "credential_id": "ID: 077c247b2bab490c443ecd9e8ded36ad",
+        "links": [
+          {
+            "label": "Verify Credential",
+            "url": "https://academy.claude.com/verify/077c247b2bab490c443ecd9e8ded36ad"
+          }
+        ]
+      },
+      {
+        "name": "Reinvention with Agentic AI",
+        "issuer": "Accenture",
+        "date": "Dec 2025",
+        "credential_id": "ID: 99099089-bccc-4bbb-a58a-4e7ce9943ea9",
+        "links": [
+          {
+            "label": "Credly Badge",
+            "url": "https://www.credly.com/badges/99099089-bccc-4bbb-a58a-4e7ce9943ea9/linked_in_profile"
+          }
+        ]
+      },
+      {
+        "name": "OOP Design Patterns in Python",
+        "issuer": "Udemy",
+        "date": "Aug 2023",
+        "credential_id": null,
+        "links": [
+          {
+            "label": "Certificate",
+            "url": "https://www.udemy.com/certificate/UC-8659df6a-0562-47d0-a5f1-36336e8206fe/"
+          }
+        ]
+      },
+      {
+        "name": "Data Manipulation & Transformation with Python, Pandas & NumPy",
+        "issuer": "Platzi",
+        "date": "Sep–Oct 2022",
+        "credential_id": null,
+        "links": [
+          {
+            "label": "Python [22 hs]",
+            "url": "https://platzi.com/p/facufalcone/curso/4095-road-to-data-diploma/diploma/detalle/"
+          },
+          {
+            "label": "Pandas & NumPy [11 hs]",
+            "url": "https://platzi.com/p/facufalcone/curso/2912-pandas-numpy/diploma/detalle/"
+          }
+        ]
+      },
+      {
+        "name": "Professional Database Course",
+        "issuer": "Código Facilito",
+        "date": "Jun 2022",
+        "credential_id": null,
+        "links": [
+          {
+            "label": "PDF Certificate",
+            "url": "https://codigofacilito.com/certificates/41887.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Google Cloud Platform (GCP) Training [20 hs]",
+        "issuer": "Platzi",
+        "date": "Jan 2022",
+        "credential_id": null,
+        "links": [
+          {
+            "label": "Certificate",
+            "url": "https://platzi.com/p/facufalcone/curso/1911-course/diploma/detalle/"
+          }
+        ]
+      },
+      {
+        "name": "Data Analysis with Python",
+        "issuer": "IEEE-ITBA",
+        "date": "Oct 2021",
+        "credential_id": null,
+        "links": []
+      }
+    ],
+    "languages": "Spanish (Native) · English (B2) · Mandarin Chinese (Basic - HSK 1)"
+  }
+}

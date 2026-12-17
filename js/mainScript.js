@@ -112,14 +112,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // ---------------------------------------------------------
-    // 3. Print / Save as PDF
-    // ---------------------------------------------------------
-    const printBtn = document.getElementById("printResumeBtn");
-    if (printBtn) {
-        printBtn.addEventListener("click", () => window.print());
-    }
-
-    // ---------------------------------------------------------
     // 4. Native <dialog closedby="any"> Modal for Local Certificate Images
     // ---------------------------------------------------------
     const certDialog = document.getElementById("certDialog");
